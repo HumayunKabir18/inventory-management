@@ -3,12 +3,18 @@ spring:
     name: inventory-management
 
   server:
-    port: 8080
+    port: 9090
 
   datasource:
     url: jdbc:postgresql://localhost:5432/inventory_management
     username: demo_env_n
     password: demo_env_n
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
   mybatis:
     mapper-locations: classpath:mapper/*.xml
     type-aliases-package: com.inventory.management.entity

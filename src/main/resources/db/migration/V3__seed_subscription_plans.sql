@@ -1,0 +1,50 @@
+INSERT INTO subscription_plans
+(
+    code,
+    name,
+    description,
+    monthly_price,
+    yearly_price,
+    max_branches,
+    max_users,
+    max_products,
+    trial_days,
+    display_order
+)
+VALUES
+    (
+        'STARTER',
+        'Starter',
+        'Suitable for small grocery shops',
+        499,
+        4990,
+        1,
+        2,
+        500,
+        14,
+        1
+    ),
+    (
+        'PROFESSIONAL',
+        'Professional',
+        'Suitable for growing businesses',
+        1499,
+        14990,
+        5,
+        20,
+        10000,
+        14,
+        2
+    ),
+    (
+        'ENTERPRISE',
+        'Enterprise',
+        'Unlimited features',
+        4999,
+        49990,
+        999999,
+        999999,
+        999999,
+        14,
+        3
+    );
